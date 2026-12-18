@@ -1,0 +1,21 @@
+patient_id,admission_date,department,diagnosis,length_of_stay,treatment_cost,outcome
+P001,2026-12-01,Cardiology,Hypertension,4,3200,Recovered
+P002,2026-12-01,Orthopedics,Fracture,6,4500,Recovered
+P003,2026-12-02,General,Influenza,2,1800,Recovered
+P004,2026-12-02,Neurology,Migraine,3,2800,Recovered
+P005,2026-12-03,Cardiology,Arrhythmia,5,5200,Recovered
+P006,2026-12-03,Orthopedics,Joint Injury,4,3500,Recovered
+P007,2026-12-04,General,Pneumonia,5,2900,Under Treatment
+P008,2026-12-04,Neurology,Epilepsy,6,4800,Referred
+P009,2026-12-05,Cardiology,Hypertension,3,2600,Recovered
+P010,2026-12-05,General,Dehydration,2,1200,Recovered
+P011,2026-12-06,Orthopedics,Fracture,7,5800,Under Treatment
+P012,2026-12-06,Neurology,Migraine,2,2100,Recovered
+P013,2026-12-07,Cardiology,Arrhythmia,6,5500,Under Treatment
+P014,2026-12-07,General,Influenza,2,1500,Recovered
+P015,2026-12-08,Orthopedics,Joint Injury,3,3000,Recovered
+P016,2026-12-08,Neurology,Epilepsy,5,4200,Recovered
+P017,2026-12-09,Cardiology,Hypertension,4,3100,Recovered
+P018,2026-12-09,General,Pneumonia,4,2700,Recovered
+P019,2026-12-10,Orthopedics,Fracture,5,4200,Recovered
+P020,2026-12-10,Neurology,Migraine,3,2400,Recovered
